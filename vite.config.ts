@@ -2,21 +2,9 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
-export default defineConfig({
-  plugins: [
-    react(),
-    tailwindcss(),
-  ],
-});
+export default defineConfig(({ command }) => ({
+  plugins: [react(), tailwindcss()],
 
-// import { defineConfig } from "vite";
-// import react from "@vitejs/plugin-react";
-// import tailwindcss from "@tailwindcss/vite";
-
-// export default defineConfig({
-//   plugins: [
-//     react(),
-//     tailwindcss(),
-//   ],
-//   base: "/MAA-TARINI-ENGINEERING-PREMIUM/",
-// });
+  // Localhost uses /, GitHub Pages uses the repository path.
+  base: command === "build" ? "/MAA-TARINI-PREMIUM/" : "/",
+}));
