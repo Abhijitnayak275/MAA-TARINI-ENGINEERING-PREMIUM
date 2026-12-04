@@ -1,0 +1,20 @@
+:root {
+  --color-dark: #171c20;
+  --color-dark-soft: #222a2f;
+  --color-ivory: #f4f2ed;
+  --color-white: #ffffff;
+  --color-text: #25292b;
+  --color-muted: #777c7e;
+  --color-accent: #b79a6b;
+  --color-orange: #e66b3c;
+  --color-border: rgba(23, 28, 32, 0.12);
+
+  --font-primary: "Manrope", sans-serif;
+  --font-secondary: "DM Sans", sans-serif;
+
+  --container-width: 1320px;
+
+  --section-padding: 110px;
+
+  --transition: all 0.35s ease;
+}
