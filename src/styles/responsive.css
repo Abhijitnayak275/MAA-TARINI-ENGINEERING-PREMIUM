@@ -713,3 +713,40 @@
     display: none;
   }
 }
+
+/* =================================
+   MOBILE NAVIGATION FIX
+================================= */
+
+@media (max-width: 768px) {
+  .navbar-menu {
+    background: #171c20 !important;
+    color: #f4f2ed !important;
+    border: 1px solid rgba(183, 154, 107, 0.25);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+  }
+
+  .navbar-menu.menu-open {
+    background: #171c20 !important;
+  }
+
+  .navbar-menu .navbar-link {
+    color: #f4f2ed !important;
+    background: transparent !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .navbar-menu .navbar-link:hover {
+    color: #b79a6b !important;
+  }
+
+  .navbar-menu .navbar-cta {
+    background: #b79a6b !important;
+    color: #171c20 !important;
+  }
+
+  .navbar-menu .navbar-cta:hover {
+    background: #f4f2ed !important;
+    color: #171c20 !important;
+  }
+}
