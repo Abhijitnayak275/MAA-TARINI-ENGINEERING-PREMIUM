@@ -7,7 +7,7 @@ import Projects from "../pages/Projects/Projects";
 import ProjectDetails from "../pages/Projects/ProjectDetails";
 import Contact from "../pages/Contact/Contact";
 
-const AppRoutes = () => {
+function AppRoutes() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
@@ -20,14 +20,13 @@ const AppRoutes = () => {
       <Route
         path="*"
         element={
-          <div style={{ padding: "120px 20px", textAlign: "center" }}>
-            <h1>404 — Page Not Found</h1>
-            <a href="/">Back to Home</a>
+          <div style={{ padding: "100px", textAlign: "center" }}>
+            <h1>404 - Page Not Found</h1>
           </div>
         }
       />
     </Routes>
   );
-};
+}
 
 export default AppRoutes;
