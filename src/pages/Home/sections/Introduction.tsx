@@ -1,5 +1,6 @@
 import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
+const BASE = import.meta.env.BASE_URL;
 
 import Reveal from "../../../components/animations/Reveal";
 
@@ -13,7 +14,8 @@ function Introduction() {
           <Reveal direction="left">
             <div className="introduction-image-wrap">
               <img
-                src="/images/about/company.png"
+                // src="/images/about/company.png"
+                 src={`${BASE}images/about/company.png`}
                 alt="Engineering and construction work"
                 className="introduction-image"
                 loading="lazy"
